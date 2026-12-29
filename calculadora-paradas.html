@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de prejuízo por máquina parada | Axion</title>
+  <meta name="description" content="Estime as perdas mensais e anuais por paradas de máquina e avalie oportunidades de manutenção e automação industrial." />
+  <meta name="theme-color" content="#06101f" />
+  <link rel="canonical" href="https://www.axionautomacao.ind.br/calculadora-paradas" />
+  <meta property="og:title" content="Calculadora de prejuízo por máquina parada | Axion" />
+  <meta property="og:description" content="Estime as perdas mensais e anuais por paradas de máquina e avalie oportunidades de manutenção e automação industrial." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Axion Automação Industrial" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://www.axionautomacao.ind.br/calculadora-paradas" />
+  <meta property="og:image" content="https://www.axionautomacao.ind.br/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="/favicon.png?v=4" />
+  
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/service-pages.css" />
+</head>
+<body>
+<header class="site-header detail-header">
+  <a class="brand" href="/" aria-label="Axion Automação Industrial — Início"><img src="/assets/axion/logo-axion-pdf-invertido.png" alt="Axion Automação Industrial" /></a>
+  <nav class="detail-nav" aria-label="Navegação principal"><a href="/#servicos">Serviços</a><a href="/#cases">Projetos</a><a href="/contratos-mensais">Contratos</a><a href="/#contato">Contato</a></nav>
+</header>
+<main class="detail-shell">
+<nav class="crumb" aria-label="Localização"><a href="/">Início</a><span aria-hidden="true">/</span><span aria-current="page">Simulador de paradas</span></nav>
+<section class="detail-section calculator-lead">
+<p class="eyebrow">Simulador de perdas na produção</p>
+<h1>Quanto custa uma máquina parada?</h1>
+<p class="detail-lead">Informe o tempo médio de parada, a frequência e a perda estimada por hora. Use o resultado para refletir sobre prioridades de manutenção e modernização.</p>
+</section>
+<section class="calc-layout">
+<form class="calc-form" id="downtime-calc" novalidate>
+  <h2>Dados da sua operação</h2><p class="detail-note">Valores iniciais ilustrativos. Ajuste para sua realidade.</p>
+  <label for="hours">Horas por parada</label><input id="hours" type="number" inputmode="decimal" min="0" max="744" step="any" value="4" required />
+  <label for="loss">Perda estimada por hora (R$)</label><input id="loss" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="1500" required />
+  <label for="occurrences">Paradas por mês</label><input id="occurrences" type="number" inputmode="decimal" min="0" max="10000" step="any" value="2" required />
+  <p class="detail-note">Insira a perda por hora já estimada pela empresa. A ferramenta não calcula margem de contribuição nem custos adicionais automaticamente.</p>
+  <p class="calc-error" role="alert" id="calc-error" hidden></p>
+  <button class="secondary-button" type="reset">Restaurar valores de exemplo</button>
+</form>
+<aside class="calc-result" aria-labelledby="result-title">
+  <p class="eyebrow" id="result-title">Perdas estimadas</p>
+  <div aria-live="polite" aria-atomic="true">
+    <span class="calc-label">Por mês</span><output id="monthly">R$ 12.000,00</output>
+    <span class="calc-label">Projeção anual</span><output id="yearly" class="calc-yearly">R$ 144.000,00</output>
+    <span class="calc-label">Horas paradas por mês</span><output id="downtime" class="calc-hours">8 h</output>
+  </div>
+  <p class="detail-note">Projeção ilustrativa baseada no mesmo padrão de paradas durante 12 meses. Não representa economia garantida após uma intervenção.</p>
+  <a class="primary-button calc-contact" id="calc-contact" href="https://wa.me/5511989774997?text=Ol%C3%A1!%20Gostaria%20de%20avaliar%20as%20paradas%20da%20opera%C3%A7%C3%A3o%20com%20a%20Axion." target="_blank" rel="noopener noreferrer">Conversar com a Axion</a>
+  <p class="detail-note">Ao clicar, você abre o WhatsApp com um resumo para revisar antes de enviar.</p>
+</aside>
+</section>
+<section class="detail-section related-services"><h2>Como podemos ajudar</h2><div><a href="/manutencao-industrial">Diagnóstico e manutenção <span aria-hidden="true">→</span></a><a href="/retrofit-industrial">Retrofit <span aria-hidden="true">→</span></a><a href="/contratos-mensais">Contratos mensais <span aria-hidden="true">→</span></a></div></section>
+</main>
+<footer class="footer detail-footer"><a href="/" aria-label="Voltar ao início"><img src="/assets/axion/logo-axion-pdf-invertido.png" alt="Axion Automação Industrial" /></a><span>Axion Automação Industrial LTDA · Atibaia/SP<br />CNPJ: 41.531.015/0001-63</span></footer>
+<script src="/calculator.js" defer></script>
+</body>
+</html>

@@ -1084,3 +1084,10 @@ p {
     padding-inline: 18px;
   }
 }
+
+/* Navegação comercial e acesso ao simulador */
+.hero-plan-link{display:inline-block;margin-top:20px;color:#bfdbfe}
+.preview-calculator{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-top:54px;padding-bottom:54px}
+.preview-calculator h2{margin-bottom:12px}
+.preview-calculator p:last-child{margin-bottom:0;max-width:720px}
+.preview-calculator .primary-button{white-space:nowrap}

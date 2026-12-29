@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.axionautomacao.ind.br/</loc>
-  </url>
+  <url><loc>https://www.axionautomacao.ind.br/</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/programacao-clp-ihm</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/retrofit-industrial</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/paineis-eletricos</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/adequacao-nr12</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/manutencao-industrial</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/contratos-mensais</loc></url>
+  <url><loc>https://www.axionautomacao.ind.br/calculadora-paradas</loc></url>
 </urlset>
