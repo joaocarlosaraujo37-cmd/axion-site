@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.axionautomacao.ind.br/sitemap.xml
