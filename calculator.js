@@ -12,11 +12,13 @@
   const contact = "https://wa.me/5511989774997?text=";
   function update() {
     const [hours, loss, occurrences] = fields.map(field => field.valueAsNumber);
-    const valid = fields.every(field => field.validity.valid && Number.isFinite(field.valueAsNumber)) && hours * occurrences <= 744;
-    fields.forEach(field => field.setAttribute("aria-invalid", String(!field.validity.valid)));
+    const inputsValid = fields.every(field => field.validity.valid && Number.isFinite(field.valueAsNumber));
+    const excessHours = inputsValid && hours * occurrences > 744;
+    const valid = inputsValid && !excessHours;
+    fields.forEach((field, index) => field.setAttribute("aria-invalid", String(!field.validity.valid || (excessHours && index !== 1))));
     if (!valid) {
       monthly.textContent = yearly.textContent = downtime.textContent = "—";
-      error.textContent = "Revise os números. O total de horas paradas por mês deve ficar entre 0 e 744.";
+      error.textContent = excessHours ? "O total de horas paradas no mês não pode exceder 744 horas." : "Revise os campos: valores não negativos e quantidade inteira de paradas.";
       error.hidden = false;
       cta.href = contact + encodeURIComponent("Olá! Gostaria de avaliar as paradas da operação com a Axion.");
       return;

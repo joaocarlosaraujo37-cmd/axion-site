@@ -19,11 +19,12 @@
   
   <link rel="stylesheet" href="/styles.css" />
   <link rel="stylesheet" href="/service-pages.css" />
-  <link rel="stylesheet" href="/site-v2.css?v=20261230" />
-  <script defer src="/site-v2.js?v=20261230"></script>
+  <link rel="stylesheet" href="/site-v2.css?v=20261230-2" />
+  <script defer src="/site-v2.js?v=20261230-2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.axionautomacao.ind.br/"},{"@type":"ListItem","position":2,"name":"Simulador de paradas","item":"https://www.axionautomacao.ind.br/calculadora-paradas"}]}</script>
 </head>
 <body>
-<a class="skip-link" href="#conteudo">Pular para o conteúdo</a><header class="site-header axion-header"><a class="brand" href="/" aria-label="Axion Automação Industrial — Início"><img src="/assets/axion/logo-axion-pdf-invertido.png" alt="Axion Automação Industrial" width="246" height="58"></a><nav class="nav axion-desktop-nav" aria-label="Navegação principal"><a href="/#servicos">Serviços</a><a href="/#cases">Projetos</a><a href="/#contratos">Contratos</a><a href="/#responsavel">Sobre</a><a href="/#contato">Contato</a></nav><a class="header-action axion-header-cta" href="/#solicitacao">Solicitar atendimento</a><details class="mobile-menu"><summary aria-label="Abrir ou fechar menu"><span class="menu-lines" aria-hidden="true"></span>Menu</summary><nav aria-label="Navegação móvel"><a href="/#servicos">Serviços</a><a href="/#cases">Projetos</a><a href="/#contratos">Contratos</a><a href="/#responsavel">Sobre</a><a href="/#contato">Contato</a><a class="primary-button" href="/#solicitacao">Solicitar atendimento</a></nav></details></header>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a><header class="site-header axion-header"><a class="brand" href="/" aria-label="Axion Automação Industrial — Início"><img src="/assets/axion/logo-axion-pdf-invertido.png" alt="Axion Automação Industrial" width="246" height="58"></a><nav class="nav axion-desktop-nav" aria-label="Navegação principal"><a href="/#servicos">Serviços</a><a href="/#cases">Projetos</a><a href="/#contratos">Contratos</a><a href="/#responsavel">Sobre</a><a href="/#contato">Contato</a></nav><a class="header-action axion-header-cta" href="/#solicitacao">Solicitar orçamento</a><a class="header-support" href="/#chamado">Abrir chamado</a><details class="mobile-menu"><summary aria-label="Abrir ou fechar menu"><span class="menu-lines" aria-hidden="true"></span>Menu</summary><nav aria-label="Navegação móvel"><a href="/#servicos">Serviços</a><a href="/#cases">Projetos</a><a href="/#contratos">Contratos</a><a href="/#responsavel">Sobre</a><a href="/#contato">Contato</a><a class="primary-button" href="/#solicitacao">Solicitar orçamento</a><a href="/#chamado" class="mobile-support-link">Abrir chamado técnico</a></nav></details></header>
 <main class="detail-shell" id="conteudo">
 <nav class="crumb" aria-label="Localização"><a href="/">Início</a><span aria-hidden="true">/</span><span aria-current="page">Simulador de paradas</span></nav>
 <section class="detail-section calculator-lead">
@@ -36,7 +37,7 @@
   <h2>Dados da sua operação</h2><p class="detail-note">Valores iniciais ilustrativos. Ajuste para sua realidade.</p>
   <label for="hours">Horas por parada</label><input id="hours" type="number" inputmode="decimal" min="0" max="744" step="any" value="4" required />
   <label for="loss">Perda estimada por hora (R$)</label><input id="loss" type="number" inputmode="decimal" min="0" max="100000000" step="any" value="1500" required />
-  <label for="occurrences">Paradas por mês</label><input id="occurrences" type="number" inputmode="decimal" min="0" max="10000" step="any" value="2" required />
+  <label for="occurrences">Paradas por mês</label><input id="occurrences" type="number" inputmode="numeric" min="0" max="10000" step="1" value="2" required />
   <p class="detail-note">Insira a perda por hora já estimada pela empresa. A ferramenta não calcula margem de contribuição nem custos adicionais automaticamente.</p>
   <p class="calc-error" role="alert" id="calc-error" hidden></p>
   <button class="secondary-button" type="reset">Restaurar valores de exemplo</button>
@@ -55,7 +56,7 @@
 </section>
 <section class="detail-section related-services"><h2>Como podemos ajudar</h2><div><a href="/manutencao-industrial">Diagnóstico e manutenção <span aria-hidden="true">→</span></a><a href="/retrofit-industrial">Retrofit <span aria-hidden="true">→</span></a><a href="/contratos-mensais">Contratos mensais <span aria-hidden="true">→</span></a></div></section>
 </main>
-<footer class="footer detail-footer"><a href="/" aria-label="Voltar ao início"><img src="/assets/axion/logo-axion-pdf-invertido.png" alt="Axion Automação Industrial" /></a><span>Axion Automação Industrial LTDA · Atibaia/SP<br />CNPJ: 41.531.015/0001-63</span></footer>
-<script src="/calculator.js" defer></script>
+<footer class="footer detail-footer"><a href="/" aria-label="Voltar ao início"><img src="/assets/axion/logo-axion-pdf-invertido.png" alt="Axion Automação Industrial" /></a><span>Axion Automação Industrial LTDA · Atibaia/SP<br />CNPJ: 41.531.015/0001-63</span><div class="footer-links"><a href="/#contato">Contato</a><a href="/#chamado">Abrir chamado</a><a href="/#privacidade">Dados do formulário</a></div></footer>
+<script src="/calculator.js?v=20261230-2" defer></script>
 </body>
 </html>
