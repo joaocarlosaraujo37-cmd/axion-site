@@ -31,3 +31,15 @@
 @media(max-width:640px){.portfolio-grid{grid-template-columns:1fr;gap:18px}.portfolio-photo-pair{aspect-ratio:1.32}.portfolio-card-body{padding:22px}.portfolio-previous-heading{margin-top:34px}.portfolio-hero-figure .portfolio-photo-pair{aspect-ratio:1.13}.portfolio-record-gallery{gap:10px}.portfolio-record-gallery figcaption{padding:10px}.portfolio-record-gallery.single-photo{grid-template-columns:minmax(0,260px)}}
 @media(prefers-reduced-motion:reduce){.portfolio-photo-pair img{transition:none}.portfolio-cover:hover img{transform:none}}
 
+
+/* Registro de software: moldura sem recorte ou alteração da captura. */
+.portfolio-software-hero{padding:10px;background:linear-gradient(135deg,var(--panel),var(--bg-soft));border-color:rgba(139,179,255,.28)}
+.portfolio-software-image{display:block;line-height:0;border-radius:6px;overflow:hidden}
+.portfolio-software-image img{display:block;width:100%;height:auto;object-fit:contain}
+.portfolio-software-hero figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;padding:12px 4px 3px;color:var(--muted)}
+.portfolio-software-hero figcaption>a{color:#a9c7ff;font-weight:750}
+.portfolio-software-hero a:focus-visible{outline:2px solid #80aaff;outline-offset:3px}
+.portfolio-test-note{margin:20px 0 0;max-width:920px;color:var(--muted);font-size:16px;line-height:1.7}
+.portfolio-test-note strong{color:var(--text)}
+@media(min-width:851px){.portfolio-detail-hero:has(.portfolio-software-hero){grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);gap:40px}}
+@media(max-width:640px){.portfolio-software-hero{padding:8px}.portfolio-software-hero figcaption{font-size:12px}}
