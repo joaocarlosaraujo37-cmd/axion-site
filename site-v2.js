@@ -22,9 +22,27 @@ if (supportForm) {
   const status = document.getElementById('form-status');
   const fallback = document.getElementById('form-fallback');
   if (fields && status && fallback) {
+    function validateContact() {
+      const phone = fields.querySelector('[name="telefone"]');
+      const digits = phone.value.replace(/\D/g, '');
+      const validPhone = /^\+?[\d\s().-]+$/.test(phone.value.trim()) &&
+        (phone.value.trim().startsWith('+') ? digits.length >= 10 && digits.length <= 15 :
+          /^(?:55)?[1-9]\d\d{8,9}$/.test(digits));
+      phone.setCustomValidity(phone.value && !validPhone ? 'Informe o telefone com DDD ou use + e o código do país.' : '');
+      for (const input of fields.querySelectorAll('input[required]:not([type="tel"]), textarea[required]')) {
+        input.setCustomValidity(input.value && !input.value.trim() ? 'Preencha este campo.' : '');
+      }
+    }
+    supportForm.addEventListener('input', () => {
+      status.hidden = true;
+      fallback.removeAttribute('href');
+      validateContact();
+    });
     fields.disabled = false;
     supportForm.addEventListener('submit', (event) => {
       event.preventDefault();
+      validateContact();
+      if (!supportForm.reportValidity()) return;
       const data = Object.fromEntries(new FormData(supportForm).entries());
       const value = (name) => String(data[name] || '').trim() || '-';
       const message = [
